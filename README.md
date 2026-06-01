@@ -75,9 +75,12 @@ VITE_SUPABASE_URL=your_supabase_url
 VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 VITE_TASK_ESCROW_ADDRESS=deployed_contract_address
 VITE_PYUSD_TOKEN_ADDRESS=0xCaC524BcA292aaade2DF8A05cC58F0a65B1B3bB9
+VITE_SEPOLIA_RPC_URL=your_public_sepolia_rpc_url
 SEPOLIA_RPC_URL=your_sepolia_rpc_url
 SEPOLIA_PRIVATE_KEY=your_private_key
 ```
+
+Keep this file local and do not commit private keys or API credentials.
 
 ### Smart Contract Setup
 
